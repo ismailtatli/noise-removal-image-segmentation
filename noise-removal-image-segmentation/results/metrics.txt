@@ -1,0 +1,12 @@
+Noise Removal and Segmentation Metrics
+=====================================
+
+Gaussian Filter Results
+MSE  : 179.5076
+PSNR : 25.5900
+IoU  : 0.9802
+
+Median Filter Results
+MSE  : 41.1857
+PSNR : 31.9833
+IoU  : 0.9820
